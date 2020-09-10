@@ -9,3 +9,4 @@ Welcome to the learnspring wiki!
 ## Create modules
 * [Modularizing a Spring Boot Application](https://reflectoring.io/spring-boot-modules/)
 * [Creating a Multi Module Project](https://spring.io/guides/gs/multi-module/)
+* [GitLab Maven Repository](https://docs.gitlab.com/ee/user/packages/maven_repository/)
